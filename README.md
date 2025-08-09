@@ -2,6 +2,8 @@
 
 A simple, web-based infinite whiteboard application designed for notes, diagrams, and brainstorming. This project allows users to draw freely, create and manipulate nodes (text, images, embeds), connect them, pan and zoom across an unlimited canvas, and save/load their work.
 
+![Infinite Canvas Screenshot](images/app-screenshot.png)
+
 ## Features
 
 *   **Infinite Canvas:** Pan and zoom across an unbounded drawing space.
