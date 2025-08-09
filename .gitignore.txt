@@ -1,0 +1,15 @@
+# For future dependency management (e.g., Node.js modules)
+node_modules/
+
+# Temporary build/distribution folders
+dist/
+build/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE-specific files (optional, but good practice)
+.vscode/
+*.sublime-project
+*.sublime-workspace
